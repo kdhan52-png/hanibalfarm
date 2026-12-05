@@ -1,0 +1,25 @@
+/* 첫 화면 뫼비우스 띠 */
+#mobius{display:block;width:100%;height:300px;margin-top:24px;pointer-events:none;position:relative;z-index:0}
+@media (min-width:768px){
+  #mobius{position:absolute;right:max(0px,calc((100vw - 1120px)/2 - 40px));top:50%;width:min(52vw,640px);height:min(52vw,640px);margin:0;transform:translateY(-50%)}
+}
+.hero>#mobius{position:relative}
+@media (min-width:768px){.hero>#mobius{position:absolute}}
+/* 후기 쓰기 페이지 */
+.review-wrap{max-width:720px;margin:0 auto;padding:48px 20px 96px}
+.review-wrap h1{font-size:clamp(32px,7vw,56px)}
+.review-wrap .lead{margin-bottom:28px}
+.field{margin-top:28px}
+.field label,.field .lbl{display:block;font-weight:800;font-size:20px;margin-bottom:8px}
+.field small{display:block;color:#5a4636;font-size:16px;margin-top:6px}
+.field input[type=text],.field textarea{width:100%;font:inherit;font-size:20px;padding:14px 16px;border:2px solid #8F3F06;border-radius:10px;background:#fff;color:var(--brown)}
+.field textarea{min-height:200px;resize:vertical;line-height:1.5}
+.field label.check{display:flex;font-weight:600;font-size:18px;margin:0;gap:12px;align-items:flex-start}
+.field .check input{width:28px;height:28px;margin-top:2px;accent-color:#B45309;flex:none}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.actions .btn{cursor:pointer;font-family:inherit}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.note{margin-top:28px;padding:16px 18px;background:var(--sand);border-radius:10px;font-size:17px}
+.msg{margin-top:16px;font-weight:700;min-height:1.5em}
+.back{display:inline-block;margin-bottom:24px;font-weight:700}
+.foot a{color:var(--accent-dark);font-weight:700}

@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://cdn.jsdelivr.net">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="extra.css">
 </head>
 <body>
 <a class="skip" href="#main">본문으로 건너뛰기</a>
@@ -30,7 +31,7 @@
     <a class="btn btn-primary" href="tel:01030000000">전화로 주문하기</a>
     <a class="btn btn-ghost" href="sms:01030000000">문자로 주문하기</a>
   </div>
-  <span class="blob" aria-hidden="true"></span>
+  <canvas id="mobius" aria-hidden="true"></canvas>
 </section>
 
 <section id="goguma" class="sec sec-dark">
@@ -64,6 +65,9 @@
     <p class="motto">“당신의 건강은 농심의 건강!”</p>
     <footer>— 하니벌 팜</footer>
   </blockquote>
+  <div class="cta reveal">
+    <a class="btn btn-primary" href="review.html">고객 후기 남기기</a>
+  </div>
 </section>
 
 <section id="delivery" class="sec sec-cream">
@@ -83,7 +87,7 @@
 </main>
 
 <footer class="foot">
-  <p>하니벌 팜 HanibalFarm · 010-3000-0000</p>
+  <p>하니벌 팜 HanibalFarm · 010-3000-0000 · <a href="review.html">고객 후기 남기기</a></p>
 </footer>
 
 <nav class="order-bar" aria-label="주문 바">
@@ -92,5 +96,6 @@
 </nav>
 
 <script src="script.js"></script>
+<script src="mobius.js"></script>
 </body>
 </html>
