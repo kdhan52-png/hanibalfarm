@@ -23,3 +23,8 @@
 .msg{margin-top:16px;font-weight:700;min-height:1.5em}
 .back{display:inline-block;margin-bottom:24px;font-weight:700}
 .foot a{color:var(--accent-dark);font-weight:700}
+
+/* 첫 화면 제목: 등장 뒤 글자가 물결치듯 살짝 오르내림 */
+@keyframes wave{0%,100%{translate:0 0}50%{translate:0 -7px}}
+.js .split.in .ch{animation:wave 4s ease-in-out infinite;animation-delay:calc(1.4s + var(--i)*140ms)}
+@media (prefers-reduced-motion:reduce){.js .split.in .ch{animation:none}}
